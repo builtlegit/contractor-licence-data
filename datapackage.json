@@ -1,0 +1,611 @@
+{
+ "name": "builtlegit-contractor-licence-records",
+ "title": "Built Legit: US contractor licence records from 5 state licensing agencies",
+ "version": "2026-11-27",
+ "homepage": "https://builtlegit.com/data/open/",
+ "licenses": [
+  {
+   "name": "CC-BY-4.0",
+   "path": "https://creativecommons.org/licenses/by/4.0/",
+   "title": "Creative Commons Attribution 4.0"
+  }
+ ],
+ "sources": [
+  {
+   "title": "Contractors State License Board (CSLB)",
+   "path": "https://www.cslb.ca.gov/"
+  },
+  {
+   "title": "Florida Department of Business and Professional Regulation (DBPR), Construction Industry Licensing Board",
+   "path": "https://www2.myfloridalicense.com/construction-industry/"
+  },
+  {
+   "title": "Oregon Construction Contractors Board (CCB)",
+   "path": "https://www.oregon.gov/ccb/"
+  },
+  {
+   "title": "Texas Department of Licensing and Regulation (TDLR)",
+   "path": "https://www.tdlr.texas.gov/"
+  },
+  {
+   "title": "Washington State Department of Labor & Industries (L&I)",
+   "path": "https://www.lni.wa.gov/"
+  }
+ ],
+ "description": "569,755 contractor licence records from the official bulk files of state licensing agencies in 5 US jurisdictions (California, Florida, Oregon, Texas, Washington), in one common layout, read 2026-11-27. Each row names the official file it came from and the date read. A business that is not found here is not thereby unlicensed. Not for employment, tenant or credit screening. Source of truth and lookup: https://builtlegit.com",
+ "created": "2026-11-27T16:06:52Z",
+ "resources": [
+  {
+   "name": "contractors-ca",
+   "path": "data/ca.csv.gz",
+   "format": "csv",
+   "compression": "gz",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "state",
+      "type": "string",
+      "description": "Two-letter code of the state whose agency published the record"
+     },
+     {
+      "name": "licence_number",
+      "type": "string",
+      "description": "Licence or registration number as the agency writes it"
+     },
+     {
+      "name": "business_name",
+      "type": "string",
+      "description": "Business name on the record, as published"
+     },
+     {
+      "name": "city",
+      "type": "string",
+      "description": "City on the record"
+     },
+     {
+      "name": "region",
+      "type": "string",
+      "description": "State or region of the business address (can differ from state)"
+     },
+     {
+      "name": "county",
+      "type": "string",
+      "description": "County, where the state file gives one"
+     },
+     {
+      "name": "classes",
+      "type": "string",
+      "description": "Licence classes or types as published, separated by a vertical bar"
+     },
+     {
+      "name": "trades",
+      "type": "string",
+      "description": "Built Legit trade keys derived from the classes (convenience grouping, not an official field)"
+     },
+     {
+      "name": "status",
+      "type": "string",
+      "description": "Normalised status: active, listed, inactive, expired, suspended or other"
+     },
+     {
+      "name": "status_as_published",
+      "type": "string",
+      "description": "The agency's own status text"
+     },
+     {
+      "name": "issued",
+      "type": "string",
+      "description": "Issue date (YYYY-MM-DD), where published"
+     },
+     {
+      "name": "expires",
+      "type": "string",
+      "description": "Expiry date (YYYY-MM-DD), where published"
+     },
+     {
+      "name": "bond_company",
+      "type": "string",
+      "description": "Surety named on the record, where published"
+     },
+     {
+      "name": "bond_amount",
+      "type": "string",
+      "description": "Bond amount in US dollars, where published"
+     },
+     {
+      "name": "workers_comp",
+      "type": "string",
+      "description": "Workers' compensation filing as published (for example Exempt), where published"
+     },
+     {
+      "name": "insurance_company",
+      "type": "string",
+      "description": "Liability insurer named on the record, where published"
+     },
+     {
+      "name": "insurance_amount",
+      "type": "string",
+      "description": "Liability insurance amount in US dollars, where published"
+     },
+     {
+      "name": "actions",
+      "type": "string",
+      "description": "Number of disciplinary actions attached from the state files read; 0 does not mean none exist"
+     },
+     {
+      "name": "source_file",
+      "type": "string",
+      "description": "Name of the official file the row came from (see sources.csv)"
+     },
+     {
+      "name": "date_read",
+      "type": "string",
+      "description": "Date the official file was read (YYYY-MM-DD)"
+     }
+    ]
+   }
+  },
+  {
+   "name": "contractors-fl",
+   "path": "data/fl.csv.gz",
+   "format": "csv",
+   "compression": "gz",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "state",
+      "type": "string",
+      "description": "Two-letter code of the state whose agency published the record"
+     },
+     {
+      "name": "licence_number",
+      "type": "string",
+      "description": "Licence or registration number as the agency writes it"
+     },
+     {
+      "name": "business_name",
+      "type": "string",
+      "description": "Business name on the record, as published"
+     },
+     {
+      "name": "city",
+      "type": "string",
+      "description": "City on the record"
+     },
+     {
+      "name": "region",
+      "type": "string",
+      "description": "State or region of the business address (can differ from state)"
+     },
+     {
+      "name": "county",
+      "type": "string",
+      "description": "County, where the state file gives one"
+     },
+     {
+      "name": "classes",
+      "type": "string",
+      "description": "Licence classes or types as published, separated by a vertical bar"
+     },
+     {
+      "name": "trades",
+      "type": "string",
+      "description": "Built Legit trade keys derived from the classes (convenience grouping, not an official field)"
+     },
+     {
+      "name": "status",
+      "type": "string",
+      "description": "Normalised status: active, listed, inactive, expired, suspended or other"
+     },
+     {
+      "name": "status_as_published",
+      "type": "string",
+      "description": "The agency's own status text"
+     },
+     {
+      "name": "issued",
+      "type": "string",
+      "description": "Issue date (YYYY-MM-DD), where published"
+     },
+     {
+      "name": "expires",
+      "type": "string",
+      "description": "Expiry date (YYYY-MM-DD), where published"
+     },
+     {
+      "name": "bond_company",
+      "type": "string",
+      "description": "Surety named on the record, where published"
+     },
+     {
+      "name": "bond_amount",
+      "type": "string",
+      "description": "Bond amount in US dollars, where published"
+     },
+     {
+      "name": "workers_comp",
+      "type": "string",
+      "description": "Workers' compensation filing as published (for example Exempt), where published"
+     },
+     {
+      "name": "insurance_company",
+      "type": "string",
+      "description": "Liability insurer named on the record, where published"
+     },
+     {
+      "name": "insurance_amount",
+      "type": "string",
+      "description": "Liability insurance amount in US dollars, where published"
+     },
+     {
+      "name": "actions",
+      "type": "string",
+      "description": "Number of disciplinary actions attached from the state files read; 0 does not mean none exist"
+     },
+     {
+      "name": "source_file",
+      "type": "string",
+      "description": "Name of the official file the row came from (see sources.csv)"
+     },
+     {
+      "name": "date_read",
+      "type": "string",
+      "description": "Date the official file was read (YYYY-MM-DD)"
+     }
+    ]
+   }
+  },
+  {
+   "name": "contractors-or",
+   "path": "data/or.csv.gz",
+   "format": "csv",
+   "compression": "gz",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "state",
+      "type": "string",
+      "description": "Two-letter code of the state whose agency published the record"
+     },
+     {
+      "name": "licence_number",
+      "type": "string",
+      "description": "Licence or registration number as the agency writes it"
+     },
+     {
+      "name": "business_name",
+      "type": "string",
+      "description": "Business name on the record, as published"
+     },
+     {
+      "name": "city",
+      "type": "string",
+      "description": "City on the record"
+     },
+     {
+      "name": "region",
+      "type": "string",
+      "description": "State or region of the business address (can differ from state)"
+     },
+     {
+      "name": "county",
+      "type": "string",
+      "description": "County, where the state file gives one"
+     },
+     {
+      "name": "classes",
+      "type": "string",
+      "description": "Licence classes or types as published, separated by a vertical bar"
+     },
+     {
+      "name": "trades",
+      "type": "string",
+      "description": "Built Legit trade keys derived from the classes (convenience grouping, not an official field)"
+     },
+     {
+      "name": "status",
+      "type": "string",
+      "description": "Normalised status: active, listed, inactive, expired, suspended or other"
+     },
+     {
+      "name": "status_as_published",
+      "type": "string",
+      "description": "The agency's own status text"
+     },
+     {
+      "name": "issued",
+      "type": "string",
+      "description": "Issue date (YYYY-MM-DD), where published"
+     },
+     {
+      "name": "expires",
+      "type": "string",
+      "description": "Expiry date (YYYY-MM-DD), where published"
+     },
+     {
+      "name": "bond_company",
+      "type": "string",
+      "description": "Surety named on the record, where published"
+     },
+     {
+      "name": "bond_amount",
+      "type": "string",
+      "description": "Bond amount in US dollars, where published"
+     },
+     {
+      "name": "workers_comp",
+      "type": "string",
+      "description": "Workers' compensation filing as published (for example Exempt), where published"
+     },
+     {
+      "name": "insurance_company",
+      "type": "string",
+      "description": "Liability insurer named on the record, where published"
+     },
+     {
+      "name": "insurance_amount",
+      "type": "string",
+      "description": "Liability insurance amount in US dollars, where published"
+     },
+     {
+      "name": "actions",
+      "type": "string",
+      "description": "Number of disciplinary actions attached from the state files read; 0 does not mean none exist"
+     },
+     {
+      "name": "source_file",
+      "type": "string",
+      "description": "Name of the official file the row came from (see sources.csv)"
+     },
+     {
+      "name": "date_read",
+      "type": "string",
+      "description": "Date the official file was read (YYYY-MM-DD)"
+     }
+    ]
+   }
+  },
+  {
+   "name": "contractors-tx",
+   "path": "data/tx.csv.gz",
+   "format": "csv",
+   "compression": "gz",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "state",
+      "type": "string",
+      "description": "Two-letter code of the state whose agency published the record"
+     },
+     {
+      "name": "licence_number",
+      "type": "string",
+      "description": "Licence or registration number as the agency writes it"
+     },
+     {
+      "name": "business_name",
+      "type": "string",
+      "description": "Business name on the record, as published"
+     },
+     {
+      "name": "city",
+      "type": "string",
+      "description": "City on the record"
+     },
+     {
+      "name": "region",
+      "type": "string",
+      "description": "State or region of the business address (can differ from state)"
+     },
+     {
+      "name": "county",
+      "type": "string",
+      "description": "County, where the state file gives one"
+     },
+     {
+      "name": "classes",
+      "type": "string",
+      "description": "Licence classes or types as published, separated by a vertical bar"
+     },
+     {
+      "name": "trades",
+      "type": "string",
+      "description": "Built Legit trade keys derived from the classes (convenience grouping, not an official field)"
+     },
+     {
+      "name": "status",
+      "type": "string",
+      "description": "Normalised status: active, listed, inactive, expired, suspended or other"
+     },
+     {
+      "name": "status_as_published",
+      "type": "string",
+      "description": "The agency's own status text"
+     },
+     {
+      "name": "issued",
+      "type": "string",
+      "description": "Issue date (YYYY-MM-DD), where published"
+     },
+     {
+      "name": "expires",
+      "type": "string",
+      "description": "Expiry date (YYYY-MM-DD), where published"
+     },
+     {
+      "name": "bond_company",
+      "type": "string",
+      "description": "Surety named on the record, where published"
+     },
+     {
+      "name": "bond_amount",
+      "type": "string",
+      "description": "Bond amount in US dollars, where published"
+     },
+     {
+      "name": "workers_comp",
+      "type": "string",
+      "description": "Workers' compensation filing as published (for example Exempt), where published"
+     },
+     {
+      "name": "insurance_company",
+      "type": "string",
+      "description": "Liability insurer named on the record, where published"
+     },
+     {
+      "name": "insurance_amount",
+      "type": "string",
+      "description": "Liability insurance amount in US dollars, where published"
+     },
+     {
+      "name": "actions",
+      "type": "string",
+      "description": "Number of disciplinary actions attached from the state files read; 0 does not mean none exist"
+     },
+     {
+      "name": "source_file",
+      "type": "string",
+      "description": "Name of the official file the row came from (see sources.csv)"
+     },
+     {
+      "name": "date_read",
+      "type": "string",
+      "description": "Date the official file was read (YYYY-MM-DD)"
+     }
+    ]
+   }
+  },
+  {
+   "name": "contractors-wa",
+   "path": "data/wa.csv.gz",
+   "format": "csv",
+   "compression": "gz",
+   "mediatype": "text/csv",
+   "encoding": "utf-8",
+   "schema": {
+    "fields": [
+     {
+      "name": "state",
+      "type": "string",
+      "description": "Two-letter code of the state whose agency published the record"
+     },
+     {
+      "name": "licence_number",
+      "type": "string",
+      "description": "Licence or registration number as the agency writes it"
+     },
+     {
+      "name": "business_name",
+      "type": "string",
+      "description": "Business name on the record, as published"
+     },
+     {
+      "name": "city",
+      "type": "string",
+      "description": "City on the record"
+     },
+     {
+      "name": "region",
+      "type": "string",
+      "description": "State or region of the business address (can differ from state)"
+     },
+     {
+      "name": "county",
+      "type": "string",
+      "description": "County, where the state file gives one"
+     },
+     {
+      "name": "classes",
+      "type": "string",
+      "description": "Licence classes or types as published, separated by a vertical bar"
+     },
+     {
+      "name": "trades",
+      "type": "string",
+      "description": "Built Legit trade keys derived from the classes (convenience grouping, not an official field)"
+     },
+     {
+      "name": "status",
+      "type": "string",
+      "description": "Normalised status: active, listed, inactive, expired, suspended or other"
+     },
+     {
+      "name": "status_as_published",
+      "type": "string",
+      "description": "The agency's own status text"
+     },
+     {
+      "name": "issued",
+      "type": "string",
+      "description": "Issue date (YYYY-MM-DD), where published"
+     },
+     {
+      "name": "expires",
+      "type": "string",
+      "description": "Expiry date (YYYY-MM-DD), where published"
+     },
+     {
+      "name": "bond_company",
+      "type": "string",
+      "description": "Surety named on the record, where published"
+     },
+     {
+      "name": "bond_amount",
+      "type": "string",
+      "description": "Bond amount in US dollars, where published"
+     },
+     {
+      "name": "workers_comp",
+      "type": "string",
+      "description": "Workers' compensation filing as published (for example Exempt), where published"
+     },
+     {
+      "name": "insurance_company",
+      "type": "string",
+      "description": "Liability insurer named on the record, where published"
+     },
+     {
+      "name": "insurance_amount",
+      "type": "string",
+      "description": "Liability insurance amount in US dollars, where published"
+     },
+     {
+      "name": "actions",
+      "type": "string",
+      "description": "Number of disciplinary actions attached from the state files read; 0 does not mean none exist"
+     },
+     {
+      "name": "source_file",
+      "type": "string",
+      "description": "Name of the official file the row came from (see sources.csv)"
+     },
+     {
+      "name": "date_read",
+      "type": "string",
+      "description": "Date the official file was read (YYYY-MM-DD)"
+     }
+    ]
+   }
+  },
+  {
+   "name": "state-summary",
+   "path": "state_summary.csv",
+   "format": "csv",
+   "mediatype": "text/csv"
+  },
+  {
+   "name": "sources",
+   "path": "sources.csv",
+   "format": "csv",
+   "mediatype": "text/csv"
+  }
+ ]
+}

@@ -1,0 +1,3 @@
+# Parquet goes on the GitHub release as assets, not in git
+*.parquet
+.DS_Store

@@ -1,0 +1,89 @@
+{
+ "generated": "2026-11-27T16:06:52Z",
+ "source_folder": "distribution/DATA_RELEASE/_live_src",
+ "version": "2026-11-27",
+ "states": 5,
+ "rows": 569755,
+ "dropped_columns": [
+  "business_phone"
+ ],
+ "files": [
+  {
+   "path": "data/ca.csv.gz",
+   "state": "CA",
+   "rows": 233836,
+   "bytes": 6384796,
+   "sha256": "2bb31f736956f79eb185b0fcdf812e61248f90473205787a41decac2c19a68c6"
+  },
+  {
+   "path": "parquet/ca.parquet",
+   "state": "CA",
+   "rows": 233836,
+   "bytes": 4503473,
+   "sha256": "aeb02837636ea1353eeb0819f8fffaee9b23e699c7005b890e532b687688f92e"
+  },
+  {
+   "path": "data/fl.csv.gz",
+   "state": "FL",
+   "rows": 95925,
+   "bytes": 1887321,
+   "sha256": "b5f7881ffd48da5e6a27b2d9c35eed08125caa14fa37e00a07235a083a3dc0aa"
+  },
+  {
+   "path": "parquet/fl.parquet",
+   "state": "FL",
+   "rows": 95925,
+   "bytes": 1696294,
+   "sha256": "46c0f9a94c650714ad6e8e092ae847f9bbe702b269c48e35e616f7b42dd456f5"
+  },
+  {
+   "path": "data/or.csv.gz",
+   "state": "OR",
+   "rows": 45889,
+   "bytes": 1415882,
+   "sha256": "4af9511a375c36ce85b19b131ba220f2748f2004dceb348b2e36b0124bb9c788"
+  },
+  {
+   "path": "parquet/or.parquet",
+   "state": "OR",
+   "rows": 45889,
+   "bytes": 1158218,
+   "sha256": "148b14a71b55551409a8329ee7213d39307547b59bfdc237ef3b23288ce1868d"
+  },
+  {
+   "path": "data/tx.csv.gz",
+   "state": "TX",
+   "rows": 41523,
+   "bytes": 865977,
+   "sha256": "edd35aedcceae1ecee7ce0ba83c4218b0c5d608b8fd51d5862c5f6901eadbcec"
+  },
+  {
+   "path": "parquet/tx.parquet",
+   "state": "TX",
+   "rows": 41523,
+   "bytes": 854305,
+   "sha256": "170f289b3e84ae65baea5763a112d1c6fc410b3260339b140e21eb03452b9707"
+  },
+  {
+   "path": "data/wa.csv.gz",
+   "state": "WA",
+   "rows": 152582,
+   "bytes": 5180373,
+   "sha256": "07010793d287771b08e3d2453990e920409cf8ce5922f64cd3b73e3140ad2566"
+  },
+  {
+   "path": "parquet/wa.parquet",
+   "state": "WA",
+   "rows": 152582,
+   "bytes": 3717524,
+   "sha256": "89fa34042ad234e1b5e8bde52a145a81539f5c2077d48bd3df8e0afc121d6e71"
+  },
+  {
+   "path": "parquet/all_states.parquet",
+   "state": "ALL",
+   "rows": 569755,
+   "bytes": 11357891,
+   "sha256": "9f1b691d3b8a4469c236e234da5d10406096fb93beb4714a28c6709e18b7d81c"
+  }
+ ]
+}

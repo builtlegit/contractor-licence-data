@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this dataset, cite it as below, and name the state agency and date read for any single record."
+title: "Built Legit: US contractor licence records from 5 state licensing agencies"
+type: dataset
+authors:
+  - name: "Built Legit"
+    website: "https://builtlegit.com"
+    email: "hello@builtlegit.com"
+abstract: >-
+  569,755 contractor licence records from the official bulk files of state licensing agencies in 5 US jurisdictions (California, Florida, Oregon, Texas, Washington), in one common layout, read 2026-11-27. Each row names the official file it came from and the date read. A business that is not found here is not thereby unlicensed. Not for employment, tenant or credit screening. Source of truth and lookup: https://builtlegit.com
+keywords:
+  - contractor licence
+  - contractor license
+  - public records
+  - construction
+  - consumer protection
+  - open data
+license: CC-BY-4.0
+url: "https://builtlegit.com/data/open/"
+repository: "https://github.com/builtlegit/contractor-licence-data"
+version: "2026-11-27"
+date-released: "2026-11-27"
+# identifiers:            # uncomment after Zenodo mints the DOI
+#   - type: doi
+#     value: "10.5281/zenodo.XXXXXXX"
+#     description: "Version DOI"
