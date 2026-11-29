@@ -1,0 +1,54 @@
+{
+  "upload_type": "dataset",
+  "title": "Built Legit: US contractor licence records from state licensing agencies (2026)",
+  "version": "2026-11-29",
+  "publication_date": "2026-11-29",
+  "creators": [
+    {
+      "name": "Built Legit"
+    }
+  ],
+  "description": "<p>Normalized US state contractor licensing records compiled from official state licensing agency bulk files. Source of truth: <a href=\"https://builtlegit.com/data/open/\">builtlegit.com/data/open/</a> (1,344,440 official records, 889,348 current active across 27 US jurisdictions; 3,887 bulk disciplinary-flagged records across CA, FL, CO, IL; 276,653 live records across AZ, NV, OR, WA). This repository mirrors 569,755 full bulk records across 5 flagship states (CA, FL, OR, TX, WA) in common CSV/Parquet layout.</p><p>Describe a missing business as \"not found in the state record\", never as unlicensed. Not a consumer reporting agency; not for employment, tenant or credit screening. Compilation licensed under CC BY 4.0.</p>",
+  "access_right": "open",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "contractor license",
+    "contractor licence",
+    "public records",
+    "CSLB",
+    "DBPR",
+    "construction",
+    "consumer protection",
+    "open data",
+    "United States"
+  ],
+  "language": "eng",
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.24617755",
+      "relation": "isIdenticalTo",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://builtlegit.com/data/open/",
+      "relation": "isDerivedFrom",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://huggingface.co/datasets/BuiltLegit1/us-state-contractor-licensing-registry-2026",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://github.com/builtlegit/contractor-licence-data",
+      "relation": "isSupplementedBy",
+      "resource_type": "dataset"
+    }
+  ],
+  "communities": [
+    {
+      "identifier": "builtlegit"
+    }
+  ],
+  "notes": "Canonical versioned Zenodo DOI: 10.5281/zenodo.24617755. Corrections: https://builtlegit.com/corrections/ | Contact: hello@builtlegit.com"
+}

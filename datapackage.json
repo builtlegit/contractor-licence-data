@@ -1,7 +1,7 @@
 {
  "name": "builtlegit-contractor-licence-records",
  "title": "Built Legit: US contractor licence records from 5 state licensing agencies",
- "version": "2026-11-27",
+ "version": "2026-11-29",
  "homepage": "https://builtlegit.com/data/open/",
  "licenses": [
   {
@@ -607,5 +607,12 @@
    "format": "csv",
    "mediatype": "text/csv"
   }
- ]
+ ],
+ "id": "https://doi.org/10.5281/zenodo.24617755",
+ "doi": "10.5281/zenodo.24617755",
+ "mirrors": {
+  "zenodo": "https://zenodo.org/records/24617755",
+  "huggingface": "https://huggingface.co/datasets/BuiltLegit1/us-state-contractor-licensing-registry-2026",
+  "github": "https://github.com/builtlegit/contractor-licence-data"
+ }
 }

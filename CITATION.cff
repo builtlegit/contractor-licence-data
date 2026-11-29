@@ -7,7 +7,7 @@ authors:
     website: "https://builtlegit.com"
     email: "hello@builtlegit.com"
 abstract: >-
-  569,755 contractor licence records from the official bulk files of state licensing agencies in 5 US jurisdictions (California, Florida, Oregon, Texas, Washington), in one common layout, read 2026-11-27. Each row names the official file it came from and the date read. A business that is not found here is not thereby unlicensed. Not for employment, tenant or credit screening. Source of truth and lookup: https://builtlegit.com
+  569,755 contractor licence records from the official bulk files of state licensing agencies in 5 US jurisdictions (California, Florida, Oregon, Texas, Washington), in one common layout, read 2026-11-27 (verified 2026-11-29). The full live registry at builtlegit.com covers 1,344,440 official records (889,348 current) across 27 US jurisdictions. Each row names the official file it came from and the date read. A business that is not found here is not thereby unlicensed. Not for employment, tenant or credit screening. Source of truth and lookup: https://builtlegit.com
 keywords:
   - contractor licence
   - contractor license
@@ -16,11 +16,16 @@ keywords:
   - consumer protection
   - open data
 license: CC-BY-4.0
+doi: "10.5281/zenodo.24617755"
 url: "https://builtlegit.com/data/open/"
 repository: "https://github.com/builtlegit/contractor-licence-data"
-version: "2026-11-27"
-date-released: "2026-11-27"
-# identifiers:            # uncomment after Zenodo mints the DOI
-#   - type: doi
-#     value: "10.5281/zenodo.XXXXXXX"
-#     description: "Version DOI"
+repository-artifact: "https://zenodo.org/records/24617755"
+version: "2026-11-29"
+date-released: "2026-11-29"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.24617755"
+    description: "CERN Zenodo archival version DOI"
+  - type: url
+    value: "https://huggingface.co/datasets/BuiltLegit1/us-state-contractor-licensing-registry-2026"
+    description: "Hugging Face open dataset mirror"

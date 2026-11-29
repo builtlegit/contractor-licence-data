@@ -57,13 +57,23 @@ Empty means the state file does not carry that field for that record. It never m
 - `actions` counts only actions in the files read. 0 does not mean the contractor has no complaints or discipline.
 - Built Legit is not a consumer reporting agency. Do not use this data for employment, tenant or credit screening.
 
+## Also published at (verified 2026-11-29)
+
+- **Canonical Web Hub (27 US jurisdictions, 1,344,440 official records / 889,348 current):** https://builtlegit.com/data/open/
+- **CERN Zenodo Archival DOI:** [10.5281/zenodo.24617755](https://doi.org/10.5281/zenodo.24617755) ([Record](https://zenodo.org/records/24617755) · [Community](https://zenodo.org/communities/builtlegit))
+- **Hugging Face Dataset:** https://huggingface.co/datasets/BuiltLegit1/us-state-contractor-licensing-registry-2026
+- **GitHub Data Mirror:** https://github.com/builtlegit/contractor-licence-data
+- **Machine-Readable Discovery:** [ai-data.json](https://builtlegit.com/.well-known/ai-data.json) · [RFC 10008 search](https://builtlegit.com/.well-known/search) · [llms.txt](https://builtlegit.com/llms.txt)
+
+Full live coverage on builtlegit.com spans 27 US jurisdictions (1,344,440 records; 889,348 current active; 3,887 bulk disciplinary records across CA 1,832, FL 768, CO 662, IL 625; California CSLB 234,547 current licences with 114,277 = 48.72% workers'-comp exempt; 276,653 live records across AZ, NV, OR, and WA). An additional 317 compliance-verified ZIP and trade open-data shards (418,576 records) are staged for edge open-data distribution (`bl-open-data`).
+
 ## Licence and credit
 
 The compilation (selection, common layout, normalised `status`, derived `trades`, documentation) is licensed under
 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The underlying records are public records of the agencies named above;
 Built Legit claims no ownership of them and each agency's own terms continue to apply (see METHOD.md, "Source terms").
 
-Cite as: Built Legit (2026). Built Legit: US contractor licence records from 5 state licensing agencies. Version 2026-11-27. https://builtlegit.com/data/open/. CC BY 4.0.
+Cite as: Built Legit (2026). Built Legit: US contractor licence records from 5 state licensing agencies. Version 2026-11-29. DOI: 10.5281/zenodo.24617755. https://builtlegit.com/data/open/. CC BY 4.0.
 For a single record, name the agency and the date read, for example "Source: Oregon Construction Contractors Board, read 2026-11-27, via Built Legit".
 
 Corrections: https://builtlegit.com/corrections/ · Contact: hello@builtlegit.com
